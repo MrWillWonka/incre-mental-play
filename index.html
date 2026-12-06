@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#07071a" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Incre-Mental" />
+    <title>Incre-Mental</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>html,body{color:#f1edff;background:#07071a;height:100%;margin:0}</style>
+    <script type="module" crossorigin src="./assets/index-Cxb1hHTS.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
+    <link rel="modulepreload" crossorigin href="./assets/three-DsDM4iVk.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-C7LMW3vk.css">
+  </head>
+  <body>
+    <div id="stage"></div>
+    <header class="top">
+      <div class="stats">
+        <div class="bank">
+          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 10L7 3l8 3-2 8-7 1z" fill="#ff8fb8" stroke="#ffc2d9" stroke-width="1.2" stroke-linejoin="round"/></svg>
+          <b id="bank">0</b><span>bits</span><span class="rate" id="rate" aria-label="Bits a second"></span>
+        </div>
+        <div><div class="gl"><span id="growLabel">Next branch</span><span id="growNum">0 / 5</span></div><div class="bar" id="growWrap"><i id="growBar"></i></div></div>
+      </div>
+      <h1>Incre-Mental</h1>
+      <div class="ctl">
+        <button class="icon" id="mute" type="button" aria-label="Mute sound" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path id="wave" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button>
+        <button class="icon" id="restart" type="button" aria-label="Restart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8"/><path d="M4 4v4.5h4.5"/></svg></button>
+      </div>
+    </header>
+    <nav class="tray" id="tray" aria-label="Helpers and upgrades">
+      <section class="crew" id="crew" aria-label="Helpers">
+        <button class="sum" id="summon" type="button"><span><b>Summon helper</b><small id="crewCount">0 of 3 homes used</small></span><span class="cost" id="sumCost"></span></button>
+      </section>
+      <section class="ups" id="ups" aria-label="Upgrades"></section>
+    </nav>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="hint" aria-live="polite"></div>
+    <div id="loading">Waking the stalk…</div>
+    <div class="card" id="done" role="dialog" aria-labelledby="doneTitle" hidden>
+      <h2 id="doneTitle">Vertical slice complete</h2>
+      <p>Your first neuron bloomed. Three helpers burst out to crew it, and it now charges and fires lightning on its own. Keep playing, or start over.</p>
+      <div class="row"><button class="btn main" id="keep" type="button">Keep playing</button><button class="btn" id="again" type="button">Restart</button></div>
+    </div>
+  </body>
+</html>
