@@ -13,10 +13,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet" />
     <style>html,body{color:#f1edff;background:#07071a;height:100%;margin:0}</style>
-    <script type="module" crossorigin src="./assets/index-BxTmnXA5.js"></script>
+    <script type="module" crossorigin src="./assets/index-DYWSYE7J.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
     <link rel="modulepreload" crossorigin href="./assets/three-DsDM4iVk.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BQOYQsGg.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-CxkQ9EfS.css">
   </head>
   <body>
     <div id="stage"></div>
@@ -27,20 +27,7 @@
           <b id="bank">0</b><span>bits</span><span class="rate" id="rate" aria-label="Bits a second"></span>
         </div>
         <div><div class="gl"><span id="growLabel">Next branch</span><span id="growNum">0 / 5</span></div><div class="bar" id="growWrap"><i id="growBar"></i></div></div>
-      </div>
-      <div id="journey">
-        <div class="stageLine"><span id="stageLabel">Incre-Mental</span><span class="steps" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div id="objective"></div><div id="pulseBank" hidden></div>
-        <div id="teach" hidden>
-          <button id="collect">Collect<small>Pull merged blocks home</small></button>
-          <button id="excavate">Excavate<small>Deliveries strike rock</small></button>
-          <button id="grow">Grow<small>Loops extend a branch</small></button>
-        </div>
-        <button id="boost" hidden></button>
-        <div id="pathActions" hidden>
-          <button id="leftPath" type="button"></button><button id="rightPath" type="button"></button>
-        </div>
-        <div id="offer" hidden><button type="button" id="swap">Move one Sparkling to gathering</button><button type="button" id="later">Later</button></div>
+        <div id="loose" hidden></div>
       </div>
       <div class="ctl">
         <button class="icon" id="mute" type="button" aria-label="Mute sound" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path id="wave" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button>
@@ -51,8 +38,8 @@
     <button id="resume" type="button" hidden>Paused · Resume</button>
     <nav class="tray" id="tray" aria-label="Helpers and upgrades">
       <section class="crew" id="crew" aria-label="Helpers">
-        <button id="fold" type="button" aria-expanded="true">Hide jobs</button>
-        <button class="sum" id="summon" type="button"><span><b>Summon helper</b><small id="crewCount">0 of 3 homes used</small></span><span class="cost" id="sumCost"></span></button>
+        <button id="fold" type="button" aria-expanded="true">Upgrades</button>
+        <button class="sum" id="summon" type="button"><span><b>Summon helper</b><small id="crewCount">0 of 2 homes used</small></span><span class="cost" id="sumCost"></span></button>
       </section>
       <section class="ups" id="ups" aria-label="Upgrades"></section>
     </nav>
@@ -61,7 +48,7 @@
     <div id="loading">Waking the stalk…</div>
     <div class="card" id="done" role="region" aria-labelledby="doneTitle" hidden>
       <h2 id="doneTitle">Memory chamber unlocked</h2>
-      <p>Your brain can now dig, collect and grow on its own. Follow the lightning into the new chamber for rich rock and double sand.</p>
+      <p>Each strike now breaks twice as much sand. Your linked neurons keep digging into the new chamber.</p>
       <div class="row"><button class="btn main" id="keep" type="button">Explore the chamber</button><button class="btn" id="again" type="button">Restart</button></div>
     </div>
   </body>
