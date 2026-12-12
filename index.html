@@ -12,10 +12,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet" />
     <style>html,body{color:#f1edff;background:#07071a;height:100%;margin:0}</style>
-    <script type="module" crossorigin src="./assets/index-Cxb1hHTS.js"></script>
+    <script type="module" crossorigin src="./assets/index-DYnrtxOD.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
     <link rel="modulepreload" crossorigin href="./assets/three-DsDM4iVk.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-C7LMW3vk.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-asXQ2EK5.css">
   </head>
   <body>
     <div id="stage"></div>
@@ -27,14 +27,24 @@
         </div>
         <div><div class="gl"><span id="growLabel">Next branch</span><span id="growNum">0 / 5</span></div><div class="bar" id="growWrap"><i id="growBar"></i></div></div>
       </div>
-      <h1>Incre-Mental</h1>
+      <div id="journey">
+        <div class="stageLine"><span id="stageLabel">Incre-Mental</span><span class="steps" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div id="objective"></div><div id="pulseBank" hidden></div>
+        <div id="pathActions" hidden>
+          <button id="leftPath" type="button"></button><button id="rightPath" type="button"></button>
+        </div>
+        <div id="offer" hidden><button type="button" id="swap">Move one Sparkling to gathering</button><button type="button" id="later">Later</button></div>
+      </div>
       <div class="ctl">
         <button class="icon" id="mute" type="button" aria-label="Mute sound" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path id="wave" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button>
         <button class="icon" id="restart" type="button" aria-label="Restart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8"/><path d="M4 4v4.5h4.5"/></svg></button>
       </div>
     </header>
+    <div id="status" hidden><span></span><button id="reloadRun" type="button">Reload</button><button id="restore" type="button">Recover backup</button><button id="exportRun" type="button">Export run</button></div>
+    <button id="resume" type="button" hidden>Paused · Resume</button>
     <nav class="tray" id="tray" aria-label="Helpers and upgrades">
       <section class="crew" id="crew" aria-label="Helpers">
+        <button id="fold" type="button" aria-expanded="true">Hide jobs</button>
         <button class="sum" id="summon" type="button"><span><b>Summon helper</b><small id="crewCount">0 of 3 homes used</small></span><span class="cost" id="sumCost"></span></button>
       </section>
       <section class="ups" id="ups" aria-label="Upgrades"></section>
@@ -42,9 +52,9 @@
     <div id="toast" role="status" aria-live="polite"></div>
     <div id="hint" aria-live="polite"></div>
     <div id="loading">Waking the stalk…</div>
-    <div class="card" id="done" role="dialog" aria-labelledby="doneTitle" hidden>
-      <h2 id="doneTitle">Vertical slice complete</h2>
-      <p>Your first neuron bloomed. Three helpers burst out to crew it, and it now charges and fires lightning on its own. Keep playing, or start over.</p>
+    <div class="card" id="done" role="region" aria-labelledby="doneTitle" hidden>
+      <h2 id="doneTitle">Three neurons connected</h2>
+      <p>Your first three-way chain is complete. Wall strikes now blast twice as much sand.</p>
       <div class="row"><button class="btn main" id="keep" type="button">Keep playing</button><button class="btn" id="again" type="button">Restart</button></div>
     </div>
   </body>
